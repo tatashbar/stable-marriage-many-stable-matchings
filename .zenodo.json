@@ -1,0 +1,43 @@
+{
+  "title": "Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9570-9427"
+    }
+  ],
+  "description": "<p>Let M(n) be the largest number of stable matchings of an instance of the stable marriage problem with n men and n women (complete strict preference lists). We give two explicit instances: one of size 9 with 420 stable matchings and one of size 11 with 1854, so M(9) &ge; 420 and M(11) &ge; 1854. The largest values we found in public sources are 412 and 1690; the OEIS sequence A357271, which records the bounds of Thurber (2002), lists 330 and 1231. The instances were found by a heuristic search and are not claimed to be optimal. The results have not yet been peer reviewed.</p><p><strong>Status.</strong> The two counts are computations. Each was made three times, by programs that share no code and use only the definition of a blocking pair; one of them tests all n! matchings. The package contains the instances, the three counters, the instances in the layout of the file linked from OEIS A357271, and the exact commands. There is no formal (Lean) proof for sizes 9 and 11. The search programs are not included, so the search cannot be repeated from the package. An instance of size 10 with 1008 stable matchings is included so that the value can be checked; that value was first made public by another person (see the note) and is not claimed here. Novelty rests on a bounded search of public sources, described in the note together with what was not read.</p><p><strong>How this work was carried out.</strong> This work was carried out by the author with extensive use of the AI system Claude (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue, set the standards of verification, and required independent re-derivations, exact computations and adversarial readings before a claim was kept. Under that direction the AI system was used to derive and check proofs, to write the programs, to run the computations and to draft the text. For ideation and for checks the author uses Anthropic's Claude models and his own tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio. The counts were repeated by separately written programs; these repetitions relied on the same AI system and may therefore share blind spots. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper and data CC BY 4.0; code MIT.</p>",
+  "keywords": [
+    "stable matching",
+    "stable marriage problem",
+    "number of stable matchings",
+    "lower bounds",
+    "explicit instances",
+    "OEIS A357271",
+    "computer search",
+    "matching theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://oeis.org/A357271",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23329599",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2611.06604",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0"
+}
