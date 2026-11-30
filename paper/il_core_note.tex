@@ -14,7 +14,7 @@
 \author{Tohid Atashbar\thanks{International Monetary Fund. The views expressed in this paper are
 those of the author and do not necessarily represent the views of the IMF, its Executive Board, or
 IMF management.}}
-\date{Version v1.0, 30 November 2026}
+\date{Version v1.1, 30 November 2026}
 \hypersetup{pdfauthor={Tohid Atashbar},
   pdftitle={Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11}}
 
@@ -68,7 +68,7 @@ do not claim it. Our instance is in the accompanying package, with the same thre
 so that the value can be checked there; we did not compare it with the instance of \cite{V3}. A
 formal proof in Lean~4 that $1000$ is not the maximum at $n=10$, based on our instance, was
 submitted on 30 November 2026 as pull request 133765 of the repository
-\texttt{lefttosolve2/open-math-agents}; it had not been accepted when this note was written, and it
+\texttt{lefttosolve2/open-math-agents} and withdrawn by the author on the same day; it
 is not part of this note.
 
 \emph{Sizes 13 and 14.} An earlier draft of this note gave $9604$ at $n=13$ and $20880$ at $n=14$.
@@ -180,14 +180,11 @@ search programs; the search cannot be repeated from it.
 
 \section{How this work was carried out}
 
-This work was carried out by the author with extensive use of the AI system Claude (Anthropic),
-under the author's direction and step-by-step guidance. The author chose the problem, directed the
+This work was carried out by the author with extensive use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the
 work at each stage, decided which results to pursue, set the standards of verification, and
 required independent re-derivations, exact computations and adversarial readings before a claim
 was kept. Under that direction the AI system was used to derive and check proofs, to write the
-programs, to run the computations and to draft the text. For ideation and for checks the author
-uses Anthropic's Claude models and his own tool, Economic Modeling Studio (``The Studio''),
-\url{https://github.com/tatashbar/Economic-Modeling-Studio}. The counts were repeated by separately
+programs, to run the computations and to draft the text. The counts were repeated by separately
 written programs; these repetitions relied on the same AI system and may therefore share blind
 spots. The author is responsible for the content and for any errors. The results have not yet been
 peer reviewed.

@@ -1,8 +1,10 @@
 # Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11
 
-Tohid Atashbar. Version v1.0, 30 November 2026. Preliminary draft; not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 30 November 2026. Preliminary draft; not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.24670370 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.24670371 .
+
+Version 1.1 (30 November 2026) changes only the wording of the section "How this work was carried out": The Studio is now named in its first sentence. No statement, proof, number, certificate or program has changed. One sentence on a pull request elsewhere was brought up to date (it was withdrawn).
 
 ## Contents
 
@@ -54,7 +56,7 @@ The outside control was made here for orders 7 and 9 only (81 and 365), on a cop
 
 ## How this work was carried out
 
-This work was carried out by the author with extensive use of the AI system Claude (Anthropic), under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue, set the standards of verification, and required independent re-derivations, exact computations and adversarial readings before a claim was kept. Under that direction the AI system was used to derive and check proofs, to write the programs, to run the computations and to draft the text. For ideation and for checks the author uses Anthropic's Claude models and his own tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
+This work was carried out by the author with extensive use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue, set the standards of verification, and required independent re-derivations, exact computations and adversarial readings before a claim was kept. Under that direction the AI system was used to derive and check proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.
 
@@ -64,4 +66,4 @@ The paper, the instances and the other data and text are licensed under Creative
 
 ## How to cite
 
-Tohid Atashbar, "Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11", version v1.0, 30 November 2026.
+Tohid Atashbar, "Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11", version v1.1, 30 November 2026.
