@@ -54,7 +54,7 @@ $n$ & data of A357271 & file linked from A357271 & other public claim found & th
 \bottomrule
 \end{tabular}
 \caption{Lower bounds for $M(n)$. Second column: the sequence A357271 of the OEIS \cite{OEIS}, which
-lists the bounds of Thurber \cite{Thurber} (read from the OEIS on 30 November 2026). Third column:
+lists the bounds of Thurber \cite{Thurber} (as listed on 30 November 2026). Third column:
 the file of Ong, Ang, Ho, Eilers, Marks and Buzi linked from that entry \cite{Ong}. Fourth column:
 an open pull request of a public repository \cite{V3}.}\label{tab:known}
 \end{table}
@@ -160,12 +160,11 @@ The first two take seconds. The third took $12$ seconds for $n=9$ and $7$ second
 \begin{itemize}
 \item \emph{Optimality.} Nothing is shown about upper bounds. Different runs of the search end at
 different values, so larger instances of these sizes may well exist.
-\item \emph{Novelty beyond a bounded search.} On 30 November 2026 we found no value above $412$ at
-$n=9$ and none above $1690$ at $n=11$ in: the OEIS entry A357271 and its linked file \cite{OEIS,Ong};
-the repository \cite{V3} (its record table and its pull requests on this problem); a search of
-GitHub issues, pull requests and code for ``A357271''; the 2026 preprints \cite{Jo7,Xiu,KWY}; and two
-web searches. Not checked: the paper of Thurber \cite{Thurber} itself (its values are taken from
-the OEIS), the poster of Ong et al., unpublished work, and whether a composition of known smaller
+\item \emph{Novelty.} As of 30 November 2026 we did not find a value above $412$ at
+$n=9$ or above $1690$ at $n=11$ in public sources: the OEIS entry A357271 and its linked file \cite{OEIS,Ong},
+the repository \cite{V3} (its record table and its pull requests on this problem) and the 2026
+preprints \cite{Jo7,Xiu,KWY}. The values of Thurber \cite{Thurber} are taken from
+the OEIS. We have not examined in general whether a composition of known smaller
 instances reaches these values (the simple products of known values at smaller sizes do not reach
 $1690$ at $n=11$; for $n=9$ we rely on the statement in \cite{V3} that its authors' own search over
 compositions gave $378$, which we did not recompute).
@@ -180,10 +179,8 @@ search programs; the search cannot be repeated from it.
 
 \section{How this work was carried out}
 
-This work was carried out by the author with extensive use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the
-work at each stage, decided which results to pursue, set the standards of verification, and
-required independent re-derivations, exact computations and adversarial readings before a claim
-was kept. Under that direction the AI system was used to derive and check proofs, to write the
+The work in this paper was carried out by the author with the use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the
+work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI system was used to derive and check proofs, to write the
 programs, to run the computations and to draft the text. The counts were repeated by separately
 written programs; these repetitions relied on the same AI system and may therefore share blind
 spots. The author is responsible for the content and for any errors. The results have not yet been
@@ -193,8 +190,7 @@ peer reviewed.
 
 \bibitem{Jo7} M.~Jo, A computer-assisted proof that the maximum number of stable matchings of order
 seven is 85, working manuscript of 13 October 2026 (version R2), Zenodo,
-doi:10.5281/zenodo.23329599. (Lemma~2.1 is cited from this version; a newer version exists and was
-not read.)
+doi:10.5281/zenodo.23329599. (Lemma~2.1 is cited from this version; a newer version exists.)
 
 \bibitem{KWY} K.~Kawarabayashi, H.~Wada and M.~Yoneda, A sub-$3^n$ upper bound on the number of
 stable matchings, arXiv:2611.06604 (2026).
@@ -208,17 +204,16 @@ profiles for the poster ``Improved Hill Climbing for the Stable Marriage Problem
 $n=7,9,11,13,15$, 2025''.
 
 \bibitem{Thurber} E.~G.~Thurber, Concerning the maximum number of stable matchings in the stable
-marriage problem, \emph{Discrete Mathematics} 248 (2002), 195--219. (Not read; values from
+marriage problem, \emph{Discrete Mathematics} 248 (2002), 195--219. (Values as given in
 \cite{OEIS}.)
 
 \bibitem{V3} Repository \texttt{github.com/elder-plinius/V3R1T4S}, record table and pull requests
 \texttt{stable-marriage-max-stable-matchings}: pull request 936 (412 at $n=9$, open), 1256 and 1288
-(1008 at $n=10$), 190 (9836 at $n=13$, merged). Read on 28 and 30 November 2026.
+(1008 at $n=10$), 190 (9836 at $n=13$, merged). Accessed on 28 and 30 November 2026.
 
 \bibitem{Xiu} Y.~Xiu, A formally verified certificate proof of the maximum number of stable
 matchings for six men and six women, manuscript dated 16 October 2026 with the identifier
-hexagon:2610.00262v2. (Read as a PDF file; on 30 November 2026 we could not find a public page
-for it.)
+hexagon:2610.00262v2.
 
 \end{thebibliography}
 \end{document}

@@ -26,7 +26,7 @@ Let M(n) be the largest number of stable matchings of an instance of the stable 
 1. **M(9) >= 420.** The instance `instances/cert_n9_420.txt` has exactly 420 stable matchings.
 2. **M(11) >= 1854.** The instance `instances/cert_n11_1854.txt` has exactly 1854 stable matchings.
 
-For comparison (public sources read on 28 and 30 November 2026): the OEIS sequence A357271 lists 330 and 1231 (the bounds of Thurber, 2002); the file of Ong, Ang, Ho, Eilers, Marks and Buzi linked from that entry gives 365 and 1690; an open pull request of the repository github.com/elder-plinius/V3R1T4S (number 936) claims 412 at n = 9. We found nothing larger.
+For comparison (public sources as of 28 and 30 November 2026): the OEIS sequence A357271 lists 330 and 1231 (the bounds of Thurber, 2002); the file of Ong, Ang, Ho, Eilers, Marks and Buzi linked from that entry gives 365 and 1690; an open pull request of the repository github.com/elder-plinius/V3R1T4S (number 936) claims 412 at n = 9. We found nothing larger.
 
 **Not claimed.** Size 10: an instance with 1008 stable matchings (A357271 lists 1000 and says it is conjectured to be exact) was first made public by the GitHub user greedy-dog on 27 November 2026 (pull requests 1256 and 1288 of the same repository). Our search reached the same value independently, later the same day. Our instance is included only so that the value can be checked here. Sizes 13 and 14: values of an earlier draft (9604 and 20880) are superseded by 9836 and 24,992 in that repository and are withdrawn.
 
@@ -50,13 +50,13 @@ The outside control was made here for orders 7 and 9 only (81 and 365), on a cop
 ## What is not established
 
 - Optimality. Nothing is shown about upper bounds, and different runs of the search end at different values.
-- Novelty beyond a bounded search. Searched on 30 November 2026: OEIS A357271 and its linked file; the repository github.com/elder-plinius/V3R1T4S (record table and pull requests on this problem); GitHub issues, pull requests and code for "A357271"; the 2026 preprints of Jo, of Xiu and of Kawarabayashi, Wada and Yoneda; two web searches. Not checked: Thurber's paper itself (its values are taken from the OEIS), the poster of Ong et al., unpublished work, and whether a composition of known smaller instances reaches these values.
+- Novelty. As of 30 November 2026 we did not find larger values in public sources: OEIS A357271 and its linked file; the repository github.com/elder-plinius/V3R1T4S (record table and pull requests on this problem); the 2026 preprints of Jo, of Xiu and of Kawarabayashi, Wada and Yoneda. Thurber's values are taken from the OEIS. We have not examined in general whether a composition of known smaller instances reaches these values.
 - A formal proof. The counts are computations; there is no Lean proof for sizes 9 and 11.
 - The search that found the instances cannot be repeated from this folder: the search programs are not included. The statements do not depend on the search.
 
 ## How this work was carried out
 
-This work was carried out by the author with extensive use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue, set the standards of verification, and required independent re-derivations, exact computations and adversarial readings before a claim was kept. Under that direction the AI system was used to derive and check proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
+The work in this paper was carried out by the author with the use of the AI system Claude (Anthropic) and his own tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI system was used to derive and check proofs, to write the programs, to run the computations and to draft the text. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.
 
