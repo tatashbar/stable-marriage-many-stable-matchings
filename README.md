@@ -67,3 +67,6 @@ The paper, the instances and the other data and text are licensed under Creative
 ## How to cite
 
 Tohid Atashbar, "Instances of the stable marriage problem with 420 stable matchings at n = 9 and 1854 at n = 11", version v1.1, 30 November 2026.
+
+> [!IMPORTANT]
+> This repository is part of my **experiments** with my AI Studio, using different AI models ([summary of all repositories](https://github.com/tatashbar/tatashbar/blob/main/REPOSITORIES.md)). I choose each problem, suggest how to attack it, and guide the work step by step. I follow the main reasoning, and accept it, reject it, or suggest another way. I do not read every line of the texts or the code. So if you ask me later about a specific line, I will most probably need to go back and read it to refresh my memory. Any errors are mine. The results are not yet peer reviewed.
